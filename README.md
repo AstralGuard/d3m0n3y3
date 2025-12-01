@@ -42,6 +42,7 @@ markdown# 🔒 D3M0N3Y3 - Advanced Keystroke Analysis Tool
 ║                                                                       ║
 ╚═══════════════════════════════════════════════════════════════════════╝
 ```
+<img width="1451" height="591" alt="d3m0n3y3" src="https://github.com/user-attachments/assets/c703ff84-b01e-4b54-b09e-d24440ae67eb" />
 
 ---
 
