@@ -330,7 +330,7 @@ D3M0N3Y3 generates professional HTML reports with the following sections:
 ### Sample Report Preview
 
 <div align="center">
-<img src="https://via.placeholder.com/800x600/0d1117/58a6ff?text=D3M0N3Y3+HTML+Report+Preview" alt="Report Preview">
+<img src="https://academy.astralguard.online/images/demoneye_report.png" alt="Report Preview" width="800">
 </div>
 
 ---
@@ -440,6 +440,9 @@ python3 d3m0n3y3.py --check-config
 
 # Test email delivery
 python3 d3m0n3y3.py --test-email
+
+# USER NOTICE
+Some commands shown here will not work but we will add them in the next version
 ```
 
 ### Architecture Overview
@@ -537,7 +540,7 @@ d3m0n3y3/
 ```
 MIT License - Educational Use Only
 
-Copyright (c) 2024 AstralGuard Cyber Academy
+Copyright (c) 2025 AstralGuard Cyber Academy
 
 This software is provided for EDUCATIONAL PURPOSES ONLY.
 Unauthorized use is strictly prohibited.
@@ -555,7 +558,7 @@ We welcome contributions from the security research community!
 
 1. **Fork the Repository**
 ```bash
-   git clone https://github.com/yourusername/d3m0n3y3.git
+   git clone https://github.com/AstralGuard/d3m0n3y3.git
    cd d3m0n3y3
    git checkout -b feature/your-feature-name
 ```
@@ -583,9 +586,9 @@ We welcome contributions from the security research community!
 
 ### 🛡️ AstralGuard Cyber Academy
 
-**Email:** security@astralguard.edu  
-**Website:** https://astralguard.edu  
-**GitHub:** [@AstralGuard](https://github.com/astralguard)
+**Email:** support@academy.astralguard.online 
+**Website:** https://academy.astralguard.online  
+**GitHub:** [@AstralGuard](https://github.com/AstralGuard)
 
 ---
 
@@ -610,8 +613,8 @@ If this tool helped your security research, please ⭐ star this repository!
 ## 🎓 Educational Resources
 
 - [OWASP Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
-- [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
-- [Ethical Hacking Courses](https://www.offensive-security.com/)
+- [AstralGuard CTF Arena](https://ctf.astralguard.online)
+- [Ethical Hacking Courses](https://academy.astralguard.online/course-details)
 - [Computer Fraud & Abuse Act](https://www.justice.gov/criminal-ccips/computer-fraud-and-abuse-act)
 
 ---
@@ -628,6 +631,6 @@ If this tool helped your security research, please ⭐ star this repository!
 ![Security](https://img.shields.io/badge/Security-Research-red.svg)
 ![Education](https://img.shields.io/badge/Purpose-Educational-yellow.svg)
 
-**D3M0N3Y3 v2.0** | © 2024 AstralGuard Cyber Academy
+**D3M0N3Y3 v2.0** | © 2025 AstralGuard Cyber Academy
 
 </div>
