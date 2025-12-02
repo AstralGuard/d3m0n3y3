@@ -99,7 +99,7 @@ D3M0N3Y3 collects comprehensive device intelligence including:
 
 ### Step 1️⃣ - Clone Repository
 ```bash
-git clone https://github.com/yourusername/d3m0n3y3.git
+git clone https://github.com/AstralGuard/d3m0n3y3.git
 cd d3m0n3y3
 ```
 
